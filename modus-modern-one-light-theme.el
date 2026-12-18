@@ -1,11 +1,11 @@
-;;; modus-one-light-theme.el --- Doom One Light on top of Modus Operandi -*- lexical-binding: t -*-
+;;; modus-modern-one-light-theme.el --- Doom One Light on top of Modus Operandi -*- lexical-binding: t -*-
 
 ;;; Code:
 
 (require 'modus-themes)
-(require 'modus-one-themes)
+(require 'modus-modern-themes)
 
-(defvar modus-one-light-palette
+(defvar modus-modern-one-light-palette
   (append
    '((bg-main     "#fafafa")
      (bg-dim      "#f0f0f0")
@@ -65,24 +65,24 @@
      (fg-completion-match-1 "#7a2e7d") (bg-completion-match-1 "#f2e5f1")
      (fg-completion-match-2 "#46784a") (bg-completion-match-2 "#e9f1e9")
      (fg-completion-match-3 "#72561b") (bg-completion-match-3 "#f0ebe1"))
-   modus-one-themes-common-palette)
+   modus-modern-themes-common-palette)
   "Doom One Light palette layered over `modus-operandi-palette'.")
 
-(defcustom modus-one-light-palette-overrides nil
-  "Overrides for `modus-one-light-palette'.
+(defcustom modus-modern-one-light-palette-overrides nil
+  "Overrides for `modus-modern-one-light-palette'.
 See Info node `(modus-themes) Palette overrides'."
   :group 'modus-themes
   :type '(repeat (list symbol (choice symbol string))))
 
 ;;;###theme-autoload
 (modus-themes-theme
- 'modus-one-light
- 'modus-one-themes
+ 'modus-modern-one-light
+ 'modus-modern-themes
  "Doom One Light colors on top of Modus Operandi."
  'light
  'modus-operandi-palette
- 'modus-one-light-palette
- 'modus-one-light-palette-overrides)
+ 'modus-modern-one-light-palette
+ 'modus-modern-one-light-palette-overrides)
 
-(provide 'modus-one-light-theme)
-;;; modus-one-light-theme.el ends here
+(provide 'modus-modern-one-light-theme)
+;;; modus-modern-one-light-theme.el ends here

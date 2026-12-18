@@ -1,4 +1,4 @@
-;;; modus-one-themes.el --- Doom One colors on top of the Modus themes -*- lexical-binding: t -*-
+;;; modus-modern-themes.el --- Doom One colors on top of the Modus themes -*- lexical-binding: t -*-
 
 ;; Author: Abdelhak Bougouffa <abougouffa@fedoraproject.org>
 ;; Version: 0.1.0
@@ -7,13 +7,13 @@
 
 ;;; Commentary:
 
-;; `modus-one-dark' and `modus-one-light' are Modus derivatives (see
+;; `modus-modern-one-dark' and `modus-modern-one-light' are Modus derivatives (see
 ;; Info node `(modus-themes) Build on top of the Modus themes') using
 ;; the palettes of `doom-one' and `doom-one-light' from doomemacs/themes.
 
 ;;; Code:
 
-(defconst modus-one-themes-common-palette
+(defconst modus-modern-themes-common-palette
   `(;; Collapse the Modus accent variants onto the Doom colors
     ,@(mapcan (lambda (hue)
                 (mapcar (lambda (variant)
@@ -73,11 +73,11 @@
     (rainbow-0 blue) (rainbow-1 magenta) (rainbow-2 green)
     (rainbow-3 violet) (rainbow-4 teal) (rainbow-5 blue)
     (rainbow-6 magenta) (rainbow-7 green) (rainbow-8 violet))
-  "Palette entries shared by the Modus One themes.")
+  "Palette entries shared by the Modus Modern themes.")
 
 ;;;###autoload
 (when load-file-name
   (add-to-list 'custom-theme-load-path (file-name-directory load-file-name)))
 
-(provide 'modus-one-themes)
-;;; modus-one-themes.el ends here
+(provide 'modus-modern-themes)
+;;; modus-modern-themes.el ends here

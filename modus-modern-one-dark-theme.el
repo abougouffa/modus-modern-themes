@@ -1,11 +1,11 @@
-;;; modus-one-dark-theme.el --- Doom One on top of Modus Vivendi -*- lexical-binding: t -*-
+;;; modus-modern-one-dark-theme.el --- Doom One on top of Modus Vivendi -*- lexical-binding: t -*-
 
 ;;; Code:
 
 (require 'modus-themes)
-(require 'modus-one-themes)
+(require 'modus-modern-themes)
 
-(defvar modus-one-dark-palette
+(defvar modus-modern-one-dark-palette
   (append
    '((bg-main     "#282c34")
      (bg-dim      "#21242b")
@@ -65,24 +65,24 @@
      (fg-completion-match-1 "#c296d7") (bg-completion-match-1 "#383445")
      (fg-completion-match-2 "#a6c08f") (bg-completion-match-2 "#333b39")
      (fg-completion-match-3 "#d8c09d") (bg-completion-match-3 "#3c3b3b"))
-   modus-one-themes-common-palette)
+   modus-modern-themes-common-palette)
   "Doom One palette layered over `modus-vivendi-palette'.")
 
-(defcustom modus-one-dark-palette-overrides nil
-  "Overrides for `modus-one-dark-palette'.
+(defcustom modus-modern-one-dark-palette-overrides nil
+  "Overrides for `modus-modern-one-dark-palette'.
 See Info node `(modus-themes) Palette overrides'."
   :group 'modus-themes
   :type '(repeat (list symbol (choice symbol string))))
 
 ;;;###theme-autoload
 (modus-themes-theme
- 'modus-one-dark
- 'modus-one-themes
+ 'modus-modern-one-dark
+ 'modus-modern-themes
  "Doom One colors on top of Modus Vivendi."
  'dark
  'modus-vivendi-palette
- 'modus-one-dark-palette
- 'modus-one-dark-palette-overrides)
+ 'modus-modern-one-dark-palette
+ 'modus-modern-one-dark-palette-overrides)
 
-(provide 'modus-one-dark-theme)
-;;; modus-one-dark-theme.el ends here
+(provide 'modus-modern-one-dark-theme)
+;;; modus-modern-one-dark-theme.el ends here
