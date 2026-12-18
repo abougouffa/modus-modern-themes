@@ -1,4 +1,4 @@
-;;; modus-modern-themes.el --- Doom One colors on top of the Modus themes -*- lexical-binding: t -*-
+;;; modus-modern-themes.el --- Modern color schemes on top of the Modus themes -*- lexical-binding: t -*-
 
 ;; Author: Abdelhak Bougouffa <abougouffa@fedoraproject.org>
 ;; Version: 0.1.0
@@ -7,14 +7,18 @@
 
 ;;; Commentary:
 
-;; `modus-modern-one-dark' and `modus-modern-one-light' are Modus derivatives (see
-;; Info node `(modus-themes) Build on top of the Modus themes') using
-;; the palettes of `doom-one' and `doom-one-light' from doomemacs/themes.
+;; Modus derivatives (see Info node `(modus-themes) Build on top of the
+;; Modus themes') using the palettes of popular themes:
+;;
+;; - `modus-modern-one-dark', `modus-modern-one-light' and
+;;   `modus-modern-vibrant': `doom-one', `doom-one-light' and
+;;   `doom-vibrant' from doomemacs/themes.
+
 
 ;;; Code:
 
 (defconst modus-modern-themes-common-palette
-  `(;; Collapse the Modus accent variants onto the Doom colors
+  `(;; Collapse the Modus accent variants onto the theme's colors
     ,@(mapcan (lambda (hue)
                 (mapcar (lambda (variant)
                           (list (intern (format "%s-%s" hue variant)) hue))
@@ -23,7 +27,7 @@
     (rust orange) (gold yellow) (olive green) (slate dark-cyan)
     (indigo violet) (maroon red) (pink magenta)
 
-    ;; Fringe and margins blend with the buffer, like in Doom
+    ;; Fringe and margins blend with the buffer
     (fringe bg-main)
     (bg-line-number-inactive bg-main)
     (bg-line-number-active bg-hl-line)
@@ -50,6 +54,10 @@
     (bg-changed-fringe orange)
     (bg-removed-fringe red)
 
+    (rainbow-0 blue) (rainbow-1 magenta) (rainbow-2 green)
+    (rainbow-3 violet) (rainbow-4 teal) (rainbow-5 blue)
+    (rainbow-6 magenta) (rainbow-7 green) (rainbow-8 violet)
+
     (builtin magenta)
     (comment fg-dim)
     (constant violet)
@@ -68,12 +76,9 @@
     (fg-prose-code orange)
     (fg-prose-verbatim green)
     (prose-todo green)
-    (prose-done fg-dim)
-
-    (rainbow-0 blue) (rainbow-1 magenta) (rainbow-2 green)
-    (rainbow-3 violet) (rainbow-4 teal) (rainbow-5 blue)
-    (rainbow-6 magenta) (rainbow-7 green) (rainbow-8 violet))
-  "Palette entries shared by the Modus Modern themes.")
+    (prose-done fg-dim))
+  "Palette entries shared by all the Modus Modern themes.
+They follow the conventions of the Doom One themes.")
 
 ;;;###autoload
 (when load-file-name
