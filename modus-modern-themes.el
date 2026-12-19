@@ -2,7 +2,7 @@
 
 ;; Author: Abdelhak Bougouffa <abougouffa@fedoraproject.org>
 ;; Version: 0.1.0
-;; Package-Requires: ((emacs "30.1") (modus-themes "5.0.0"))
+;; Package-Requires: ((emacs "30.1"))
 ;; Keywords: faces, theme
 
 ;;; Commentary:
