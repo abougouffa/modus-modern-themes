@@ -2,7 +2,7 @@
 
 ;; Author: Abdelhak Bougouffa <abougouffa@fedoraproject.org>
 ;; Version: 0.1.0
-;; Package-Requires: ((emacs "30.1"))
+;; Package-Requires: ((emacs "30.1") (modus-themes "5.0.0"))
 ;; Keywords: faces, theme
 
 ;;; Commentary:
@@ -17,7 +17,7 @@
 
 ;;; Code:
 
-(require-theme 'modus-themes)
+(require 'modus-themes)
 
 (defconst modus-modern-themes-common-palette
   `(;; Collapse the Modus accent variants onto the theme's colors
