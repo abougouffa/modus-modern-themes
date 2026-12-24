@@ -2,7 +2,6 @@
 
 ;;; Code:
 
-(require 'modus-themes)
 (require 'modus-modern-themes)
 
 (defvar modus-modern-vibrant-palette

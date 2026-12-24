@@ -17,6 +17,8 @@
 
 ;;; Code:
 
+(require-theme 'modus-themes)
+
 (defconst modus-modern-themes-common-palette
   `(;; Collapse the Modus accent variants onto the theme's colors
     ,@(mapcan (lambda (hue)
